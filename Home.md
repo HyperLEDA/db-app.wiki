@@ -1,1 +1,2 @@
-Welcome to the db-app wiki!
+Это главная страница документации проекта HyperLeda.
+
