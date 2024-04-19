@@ -1,1 +1,1 @@
-Документация доступна на странице <hyperleda.github.io/db-app/>
+Документация доступна на странице https://hyperleda.github.io/db-app/
